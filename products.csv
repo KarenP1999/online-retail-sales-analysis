@@ -1,0 +1,22 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Wireless Mouse,Electronics,342.8,180.54
+P002,Bluetooth Speaker,Electronics,158.73,93.61
+P003,USB-C Hub,Electronics,125.39,84.62
+P004,Webcam,Electronics,18.56,13.13
+P005,Laptop Stand,Electronics,164.36,82.51
+P006,Noise Cancelling Headphones,Electronics,347.38,241.28
+P007,Office Chair,Furniture,389.71,283.57
+P008,Standing Desk,Furniture,300.62,212.9
+P009,Bookshelf,Furniture,362.14,251.3
+P010,Desk Lamp,Furniture,99.75,69.87
+P011,Filing Cabinet,Furniture,95.41,52.24
+P012,Notebook Pack,Office Supplies,107.74,74.22
+P013,Printer Paper,Office Supplies,309.31,207.3
+P014,Stapler,Office Supplies,63.34,33.21
+P015,Sticky Notes,Office Supplies,254.71,129.87
+P016,Pen Set,Office Supplies,317.56,161.43
+P017,Coffee Maker,Home & Kitchen,152.3,81.15
+P018,Blender,Home & Kitchen,364.75,212.17
+P019,Air Fryer,Home & Kitchen,172.05,94.66
+P020,Toaster,Home & Kitchen,316.74,227.77
+P021,Electric Kettle,Home & Kitchen,152.68,95.49
